@@ -1,0 +1,118 @@
+<style>
+  /* Impostazioni generali responsive */
+  html, body {
+    height: 100%;
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+
+  body {
+    background: linear-gradient(-45deg, #041026, #0b2a4a, #061022, #09203f);
+    background-size: 400% 400%;
+    animation: gradientMove 20s ease infinite;
+    color: #e6f7f0;
+  }
+
+  @keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  /* Box regalo adattivo */
+  .gift-box {
+    width: 30vw;        /* più flessibile su mobile */
+    max-width: 140px;   /* limite massimo */
+    height: 30vw;
+    max-height: 140px;
+    position: relative;
+    cursor: pointer;
+    margin-bottom: 20px;
+    animation: bounce 2s infinite;
+  }
+
+  @keyframes bounce {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }
+
+  .box, .lid, .bow, .ribbon, .knot { /* rimane invariato */ }
+
+  .hint-text {
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 16px;
+    opacity: 0.9;
+    animation: blink 2s infinite;
+  }
+
+  @keyframes blink {
+    0%,100% { opacity: 0.9; }
+    50% { opacity: 0.5; }
+  }
+
+  /* Card adattiva */
+  .card {
+    background: linear-gradient(180deg, var(--card), #05182f);
+    padding: 16px 20px;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(8,18,30,0.6);
+    max-width: 95vw; /* adattamento mobile */
+    width: 100%;
+    display: none;
+    z-index: 2;
+  }
+
+  .visual {
+    margin-top: 12px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: linear-gradient(180deg, #0d4169 0%, #0b2740 100%);
+    height: 25vw;
+    max-height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 8px;
+  }
+
+  .reveal-wrap {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .btn, .input-guess button {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+
+  .input-guess input {
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  .secret {
+    margin-top: 16px;
+    padding: 14px;
+    font-size: 14px;
+  }
+
+  .download a {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+
+  /* Cuori e pacchetti */
+  .heart, .giftIcon {
+    font-size: 20px;
+  }
+</style>
